@@ -1,0 +1,634 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>学院藏青 · 高校与科研 PPT / WORD — 色鉴 ATLAS</title>
+<style>
+:root{
+  --paper:#F2EEE5; --paper2:#FAF7F0; --a-ink:#17150F; --a-muted:#6C6455; --a-line:#CFC7B6; --a-red:#B0472E;
+  --serif:"Noto Serif CJK SC","Source Han Serif SC","Songti SC",Georgia,serif;
+  --sans:"Noto Sans CJK SC","Source Han Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
+  --mono:"JetBrains Mono","SFMono-Regular",Consolas,"Liberation Mono",monospace;
+  --p-bg:#F6F2E6; --p-surface:#FFFDF7;
+  --p-ink:#1C2430; --p-muted:#575D66;
+  --p-primary:#1B2A41; --p-accent:#7A2E3C;
+  --p-line:#DAD2C2;
+  --p-on-primary:#FFFFFF; --p-on-accent:#FFFFFF;
+  --p-c1:#1B2A41; --p-c2:#6B7F99; --p-c3:#C8A45A; --p-c4:#C9BFA8;
+  --p-tint:#E8E8E5; --p-tint2:#D1D3D3; --p-deep:#172337; --p-accent-tint:#EADED5;
+  --p-hero-num:#1B2A41;
+  
+  --ui-rule:#1B2A41;
+}
+
+:root{
+  --paper:#F2EEE5; --paper2:#FAF7F0; --a-ink:#17150F; --a-muted:#6C6455;
+  --a-line:#CFC7B6; --a-red:#B0472E; --a-blue:#24425F;
+  --serif:"Noto Serif CJK SC","Source Han Serif SC","Songti SC",Georgia,serif;
+  --sans:"Noto Sans CJK SC","Source Han Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
+  --mono:"JetBrains Mono","SFMono-Regular",Consolas,"Liberation Mono",monospace;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--a-ink);font-family:var(--sans);font-size:15px;line-height:1.6}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+img{max-width:100%}
+.grain{position:fixed;inset:0;z-index:120;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.045'/%3E%3C/svg%3E");mix-blend-mode:multiply}
+.topbar{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:18px;padding:13px 32px;background:var(--paper);border-bottom:1px solid var(--a-line)}
+.brand{font-family:var(--serif);font-weight:700;font-size:18px;letter-spacing:.04em}
+.brand small{font-family:var(--mono);font-size:9px;font-weight:400;letter-spacing:.22em;color:var(--a-muted);margin-left:7px}
+.topmeta{font-family:var(--mono);font-size:10px;letter-spacing:.14em;color:var(--a-muted)}
+.topright{margin-left:auto;display:flex;align-items:center;gap:20px;font-size:11px;color:var(--a-muted)}
+.topright a:hover{color:var(--a-ink)}
+.topright .xlink{color:var(--ui-rule)}
+.spine{display:flex;height:7px}
+.spine i{display:block;height:100%}
+main{max-width:1200px;margin:0 auto;padding:0 32px 72px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:48px;padding:52px 0 34px;border-bottom:1px solid var(--a-line)}
+.eyebrow{display:flex;align-items:center;gap:8px;font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--a-muted)}
+.dot{width:8px;height:8px;display:inline-block}
+h1{font-family:var(--serif);font-size:clamp(38px,4.6vw,62px);line-height:1.08;font-weight:600;margin:16px 0 8px;letter-spacing:-.012em}
+h1 em{display:block;font-family:var(--serif);font-size:17px;font-weight:400;font-style:italic;letter-spacing:.03em;color:var(--a-muted);margin-top:10px}
+.desc{max-width:680px;margin:16px 0 0;font-size:15px;line-height:1.9}
+.intro-note{max-width:680px;margin:13px 0 0;padding-left:12px;border-left:2px solid var(--ui-rule);font-size:11.5px;line-height:1.8;color:var(--a-muted)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:20px}
+.tag{border:1px solid var(--a-line);padding:4px 8px;font-family:var(--mono);font-size:10px;letter-spacing:.04em;color:var(--a-muted);background:transparent}
+.tag.mood{border-color:var(--ui-rule);color:var(--ui-rule)}
+.tag.key::before{content:"#";margin-right:2px;color:var(--ui-rule)}
+.hero-side{border-left:1px solid var(--a-line);padding-left:24px;display:flex;flex-direction:column;justify-content:space-between;gap:24px}
+.bigno{font-family:var(--serif);font-size:92px;line-height:.85;font-weight:600;color:var(--ui-rule);letter-spacing:-.02em}
+.meta-list{font-family:var(--mono);font-size:10px;line-height:1.95;letter-spacing:.06em;color:var(--a-muted)}
+.meta-list b{display:block;color:var(--a-ink);font-weight:500}
+.swatch-head{display:flex;justify-content:space-between;gap:16px;padding:13px 0 8px;font-family:var(--mono);font-size:8px;letter-spacing:.1em;color:var(--a-muted);border-bottom:1px solid var(--a-line)}
+.swatches{display:grid;grid-template-columns:repeat(7,1fr);border-bottom:1px solid var(--a-line)}
+.states{padding:30px 0;border-bottom:1px solid var(--a-line)}
+.states-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-bottom:10px}
+.states-head .hint{font-family:var(--mono);font-size:8px;letter-spacing:.05em;color:var(--a-muted)}
+.state-grid{display:grid;grid-template-columns:repeat(8,1fr);gap:6px}
+.state{margin:0;border:1px solid var(--a-line);background:var(--paper2);cursor:copy;min-width:0}
+.state .c{height:56px;position:relative;box-shadow:inset 0 0 0 1px rgba(0,0,0,.06)}
+.state .hex{position:absolute;left:5px;bottom:4px;font-family:var(--mono);font-size:8px;letter-spacing:.02em}
+.state figcaption{padding:5px 6px 6px;min-height:34px}
+.state figcaption b{display:block;font-size:8.5px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.state figcaption span{display:block;font-family:var(--mono);font-size:7px;color:var(--a-muted);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.state-note{margin:10px 0 0;font-size:10px;line-height:1.8;color:var(--a-muted)}
+.state-note b{color:var(--a-ink);font-weight:500}
+.shared-mini{padding:26px 0;border-bottom:1px solid var(--a-line)}
+.shared-mini-row{display:grid;grid-template-columns:1.2fr .8fr;gap:14px;align-items:stretch}
+.mini-fns{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.mini-fn{border:1px solid var(--a-line);background:var(--paper2);min-width:0}
+.mini-fn .bar{height:30px;display:flex;align-items:center;padding:0 7px;font-size:8px;font-weight:600}
+.mini-fn .soft{height:28px;display:flex;align-items:center;padding:0 7px;font-size:8px;border-top:1px solid}
+.mini-neutral-wrap{border:1px solid var(--a-line);background:var(--paper2);padding:6px;display:flex;flex-direction:column;justify-content:space-between}
+.mini-neutral{display:flex;height:44px;gap:1px}
+.mini-neutral i{flex:1;display:block}
+.mini-neutral-lab{font-family:var(--mono);font-size:7px;letter-spacing:.06em;color:var(--a-muted);margin-top:5px;text-align:right}
+.shared-mini .state-note a{color:var(--ui-rule)}
+.sw{margin:0;cursor:copy;min-width:0}
+.sw .chip{height:150px;position:relative;box-shadow:inset 0 0 0 1px rgba(0,0,0,.07);transition:height .18s ease}
+.sw:hover .chip{height:160px}
+.sw .hex{position:absolute;left:10px;bottom:7px;font-family:var(--mono);font-size:10px;letter-spacing:.04em}
+.sw .cap{padding:9px 10px 18px;border-right:1px solid var(--a-line);min-height:66px}
+.sw:last-child .cap{border-right:0}
+.sw .cap b{display:block;font-size:12px;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sw .cap span{display:block;font-family:var(--mono);font-size:8.5px;color:var(--a-muted);margin-top:3px;letter-spacing:.05em}
+.meta{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,.85fr);gap:44px;padding:40px 0;border-bottom:1px solid var(--a-line)}
+.sec-title{font-family:var(--mono);font-size:10px;letter-spacing:.18em;color:var(--a-muted);margin:0 0 14px;text-transform:uppercase}
+table.tokens{width:100%;border-collapse:collapse}
+.tokens th{text-align:left;padding:0 8px 7px 0;font-family:var(--mono);font-size:8.5px;font-weight:400;letter-spacing:.1em;color:var(--a-muted);border-bottom:1px solid var(--a-ink)}
+.tokens td{border-top:1px solid var(--a-line);padding:8px 8px 8px 0;vertical-align:middle;font-size:11.5px}
+.tokens tr:first-child td{border-top:0}
+.tokens td.mini{padding-right:10px;width:16px}
+.tokens td.mini i{display:block;width:14px;height:14px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.12)}
+.tokens td.role{font-family:var(--mono);font-size:9px;letter-spacing:.08em;color:var(--ui-rule);white-space:nowrap;width:64px}
+.tokens td.nm b{display:block;font-weight:600}
+.tokens td.nm span{display:block;color:var(--a-muted);font-size:9.5px;margin-top:1px}
+.tokens td.hx{font-family:var(--mono);font-size:10px;white-space:nowrap;text-align:right;padding-right:14px}
+.tokens td.hx b{font-weight:500}
+.tokens td.hx span{display:block;color:var(--a-muted);font-size:8px;margin-top:2px}
+.aside{padding-top:2px}
+.prop{margin-bottom:28px}
+.propbar{display:flex;height:13px;margin:9px 0 7px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
+.propbar i{display:block}
+.propbar .p-bg{width:60%;background:var(--p-bg)}
+.propbar .p-pr{width:30%;background:var(--p-primary)}
+.propbar .p-ac{width:10%;background:var(--p-accent)}
+.proplabel{font-family:var(--mono);font-size:8.5px;color:var(--a-muted);letter-spacing:.04em;line-height:1.7}
+.conrow{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:7px 0;border-top:1px solid var(--a-line);font-size:10.5px}
+.conrow:first-of-type{border-top:1px solid var(--a-line)}
+.conrow span{color:var(--a-muted)}
+.conrow b{font-family:var(--mono);font-weight:500;font-size:10px}
+.grade{font-family:var(--mono);font-size:8px;border:1px solid currentColor;padding:0 3px;margin-left:6px;letter-spacing:.04em}
+.g-ok{color:#2F6047}
+.g-warn{color:#9A5B1F}
+.g-bad{color:#9E2B25}
+.demo{padding:44px 0 40px;border-bottom:1px solid var(--a-line)}
+.demo-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:18px}
+.demo-head h2{font-family:var(--serif);font-size:27px;font-weight:600;margin:0;letter-spacing:-.01em}
+.demo-head p{margin:0;font-family:var(--mono);font-size:9px;letter-spacing:.06em;color:var(--a-muted);text-align:right}
+.demo-mat{background:var(--paper2);border:1px solid var(--a-line);padding:22px;overflow:hidden}
+.frame-label{display:flex;justify-content:space-between;font-family:var(--mono);font-size:8.5px;letter-spacing:.1em;color:var(--a-muted);margin:0 0 7px}
+.frame-label + .frame-label{margin-top:26px}
+.slide{background:var(--p-bg);color:var(--p-ink);display:flex;flex-direction:column;padding:30px 38px 20px;position:relative;aspect-ratio:16/9;overflow:hidden;max-width:1000px;margin:0 auto}
+.slide::before{content:"";position:absolute;left:0;top:0;width:100%;height:5px;background:var(--p-primary)}
+.s-top{display:flex;justify-content:space-between;gap:16px;font-family:var(--mono);font-size:8px;letter-spacing:.11em;color:var(--p-muted);border-bottom:1px solid var(--p-line);padding-bottom:8px}
+.slide h2{font-family:var(--demo-display);font-size:clamp(24px,2.9vw,38px);line-height:1.16;margin:12px 0 3px;font-weight:600;letter-spacing:-.01em}
+.s-sub{color:var(--p-muted);font-size:12px;margin:0 0 15px}
+.s-body{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:30px;flex:1;min-height:0;margin-bottom:8px}
+.s-left{display:flex;flex-direction:column;justify-content:flex-start;gap:16px;min-height:0}
+.s-bullets{margin:0;padding:0;list-style:none;counter-reset:b;align-self:start}
+.s-bullets li{counter-increment:b;position:relative;padding:10px 0 10px 25px;border-top:1px solid var(--p-line);font-size:12px;line-height:1.6}
+.s-bullets li:first-child{border-top:0;padding-top:2px}
+.s-bullets li::before{content:counter(b,decimal-leading-zero);position:absolute;left:0;top:11px;font-family:var(--mono);font-size:8px;color:var(--p-accent)}
+.s-bullets li:first-child::before{top:3px}
+.s-take{margin:0;border-left:2px solid var(--p-accent);padding:1px 0 1px 12px}
+.s-take span{display:block;font-family:var(--mono);font-size:7px;letter-spacing:.12em;color:var(--p-accent);margin-bottom:3px}
+.s-take p{font-family:var(--demo-display);font-style:italic;font-size:11.5px;line-height:1.65;color:var(--p-primary);margin:0}
+.s-chart{margin:0;background:var(--p-tint);border:1px solid var(--p-line);padding:11px 14px 9px;display:flex;flex-direction:column;align-self:start;flex:0 0 auto}
+.s-chart figcaption{display:flex;justify-content:space-between;gap:10px;font-size:10px;color:var(--p-ink)}
+.s-chart figcaption em{font-style:normal;font-family:var(--mono);font-size:8px;color:var(--p-muted)}
+.plot{position:relative;height:176px;margin-top:12px;flex:0 0 176px;padding-top:12px}
+.grid{position:absolute;inset:12px 0 18px 0;background:repeating-linear-gradient(to top,var(--p-line) 0 1px,transparent 1px 25%)}
+.groups{position:absolute;inset:12px 0 18px 0;display:flex;gap:14px}
+.group{flex:1;position:relative;min-width:0}
+.bars{display:flex;align-items:flex-end;gap:4px;height:100%}
+.bar{flex:1;position:relative;height:calc(var(--h) * 1%);min-height:2px;background:var(--p-c1)}
+.bar.s2{background:var(--p-c2)}
+.bar b{position:absolute;top:-10px;left:50%;transform:translateX(-50%);font-family:var(--mono);font-size:7px;font-weight:400;color:var(--p-muted);white-space:nowrap}
+.g-label{position:absolute;bottom:-15px;left:0;width:100%;text-align:center;font-family:var(--mono);font-size:7px;color:var(--p-muted)}
+.s-legend{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px;font-family:var(--mono);font-size:7.5px;color:var(--p-muted)}
+.s-legend span{display:flex;align-items:center;gap:4px}
+.s-legend i{width:6px;height:6px;display:inline-block}
+.s-table{width:100%;border-collapse:collapse;font-size:10.5px;margin-top:0}
+.s-table th{text-align:left;padding:4px 8px 4px 0;border-bottom:1px solid var(--p-ink);font-family:var(--mono);font-size:8px;font-weight:400;letter-spacing:.08em;color:var(--p-muted)}
+.s-table td{padding:6px 8px 6px 0;border-bottom:1px solid var(--p-line)}
+.s-table td:first-child{font-weight:600}
+.s-foot{display:flex;justify-content:space-between;gap:16px;margin-top:8px;font-family:var(--mono);font-size:7px;color:var(--p-muted);letter-spacing:.04em}
+.doc-wrap{display:flex;justify-content:center;margin-top:26px}
+.doc{background:var(--p-surface);border:1px solid var(--p-line);width:min(660px,100%);padding:36px 44px 30px;color:var(--p-ink);position:relative;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.doc-top{display:flex;justify-content:space-between;gap:16px;font-family:var(--mono);font-size:7.5px;letter-spacing:.12em;color:var(--p-muted);border-bottom:1px solid var(--p-line);padding-bottom:9px}
+.doc h3{font-family:var(--demo-display);font-size:21px;line-height:1.35;margin:16px 0 10px;font-weight:600}
+.doc p{font-size:10.5px;line-height:1.95;margin:0 0 10px}
+.doc blockquote{margin:12px 0 14px;padding:6px 0 6px 13px;border-left:2px solid var(--p-accent);font-family:var(--demo-display);font-style:italic;font-size:12px;line-height:1.7;color:var(--p-primary)}
+.doc-points{display:grid;grid-template-columns:1fr 1fr;gap:12px;border-top:1px solid var(--p-line);padding-top:11px;margin-top:4px}
+.doc-points div{font-size:8.5px;line-height:1.6;color:var(--p-muted)}
+.doc-points b{display:block;font-size:9.5px;color:var(--p-ink);margin-bottom:1px}
+.doc-foot{display:flex;justify-content:space-between;margin-top:18px;padding-top:8px;border-top:1px solid var(--p-line);font-family:var(--mono);font-size:7px;color:var(--p-muted)}
+.browser{border:1px solid var(--p-line);background:var(--p-bg);color:var(--p-ink);overflow:hidden}
+.bbar{display:flex;align-items:center;gap:8px;padding:7px 12px;background:var(--p-surface);border-bottom:1px solid var(--p-line)}
+.bbar .dots i{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--p-muted);opacity:.45;margin-right:4px}
+.bbar .url{margin:0 auto;min-width:240px;text-align:center;padding:2px 12px;background:var(--p-bg);border:1px solid var(--p-line);font-family:var(--mono);font-size:7.5px;color:var(--p-muted)}
+.site{padding:0 34px}
+.snav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:15px 0;border-bottom:1px solid var(--p-line)}
+.sbrand{display:flex;align-items:center;gap:9px}
+.smark{width:24px;height:24px;display:flex;align-items:center;justify-content:center;background:var(--p-primary);color:var(--p-on-primary);font-family:var(--mono);font-size:10px;font-weight:600}
+.sname{font-family:var(--demo-display);font-size:13px;font-weight:600;letter-spacing:.01em}
+.snavlinks{display:flex;gap:18px;font-size:8.5px;color:var(--p-muted)}
+.snav .btn-p{padding:6px 11px;font-size:8px}
+.whero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:36px;padding:34px 0 26px}
+.wkicker{font-family:var(--mono);font-size:8px;letter-spacing:.16em;text-transform:uppercase;color:var(--p-primary)}
+.whero h1{font-family:var(--demo-display);font-size:clamp(24px,3vw,38px);line-height:1.16;margin:10px 0 11px;font-weight:600;letter-spacing:-.012em;color:var(--p-ink)}
+.wsub{max-width:430px;font-size:11px;line-height:1.8;color:var(--p-muted);margin:0}
+.wactions{display:flex;flex-wrap:wrap;gap:9px;margin-top:17px}
+.btn-p{display:inline-block;background:var(--p-primary);color:var(--p-on-primary);padding:8px 14px;font-size:9px;letter-spacing:.03em}
+.btn-g{display:inline-block;border:1px solid var(--p-line);color:var(--p-ink);padding:8px 14px;font-size:9px;letter-spacing:.03em}
+.hero-card{background:var(--p-tint);border:1px solid var(--p-line);padding:16px;display:flex;flex-direction:column;justify-content:space-between;min-height:180px}
+.hero-card .k{font-family:var(--mono);font-size:7px;letter-spacing:.1em;color:var(--p-muted)}
+.hero-card .big{font-family:var(--demo-display);font-size:29px;line-height:1;color:var(--p-hero-num);margin:5px 0 2px}
+.hero-card .cap{font-size:8.5px;color:var(--p-muted)}
+.spark{display:flex;align-items:flex-end;gap:3px;height:42px;margin-top:13px}
+.spark i{flex:1;background:var(--p-c1)}
+.spark i:nth-child(2){background:var(--p-c2)}
+.spark i:nth-child(3){background:var(--p-c3)}
+.spark i:nth-child(4){background:var(--p-c4)}
+.spark i:nth-child(5){background:var(--p-c1)}
+.wstats{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--p-line);border-bottom:1px solid var(--p-line)}
+.wstat{padding:14px 0 14px 18px;border-right:1px solid var(--p-line)}
+.wstat:first-child{padding-left:0}
+.wstat:last-child{border-right:0}
+.wstat b{display:block;font-family:var(--demo-display);font-size:22px;line-height:1.2;font-weight:600}
+.wstat span{display:block;font-size:8px;letter-spacing:.04em;color:var(--p-muted);margin-top:2px}
+.wcards{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;padding:22px 0}
+.wcard{position:relative;background:var(--p-surface);border:1px solid var(--p-line);padding:16px 15px 15px}
+.wcard::before{content:"";position:absolute;top:0;left:0;width:26px;height:1px;background:var(--p-accent);box-shadow:0 0 0 1.5px var(--p-accent)}
+.wcard h3{font-family:var(--demo-display);font-size:14px;margin:7px 0 5px;font-weight:600}
+.wcard p{font-size:9px;line-height:1.7;color:var(--p-muted);margin:0}
+.wtablewrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:28px;align-items:start;padding:6px 0 24px}
+.wtablewrap h4{font-family:var(--demo-display);font-size:14px;margin:0 0 5px}
+.wtablewrap p{font-size:8.5px;line-height:1.7;color:var(--p-muted);margin:0}
+.wtable{width:100%;border-collapse:collapse;font-size:9px}
+.wtable th{text-align:left;padding:0 0 5px;border-bottom:1px solid var(--p-ink);font-family:var(--mono);font-size:7px;font-weight:400;letter-spacing:.08em;color:var(--p-muted)}
+.wtable td{padding:6px 0;border-bottom:1px solid var(--p-line)}
+.wtable td:first-child{font-weight:600}
+.wtable td:not(:first-child){text-align:right;font-family:var(--mono);font-size:8px}
+.sitefoot{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-top:1px solid var(--p-line);font-family:var(--mono);font-size:7px;letter-spacing:.04em;color:var(--p-muted)}
+.strip{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;padding:34px 0;border-bottom:1px solid var(--a-line)}
+.series-row{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:2px}
+.series-row figure{margin:0;border:1px solid var(--a-line);background:var(--paper2)}
+.series-row .sc{height:64px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.05)}
+.series-row figcaption{padding:7px 8px;font-size:9px;line-height:1.45}
+.series-row figcaption b{display:block;font-weight:600}
+.series-row figcaption span{font-family:var(--mono);font-size:8px;color:var(--a-muted)}
+.tips{display:grid;gap:20px}
+.tip{border-top:1px solid var(--a-line);padding-top:12px}
+.tip h3{font-family:var(--mono);font-size:9px;letter-spacing:.14em;color:var(--a-muted);margin:0 0 7px;font-weight:400;text-transform:uppercase}
+.tip p,.tip li{font-size:11px;line-height:1.75;margin:0}
+.tip ul{margin:0;padding-left:16px}
+.tip li + li{margin-top:4px}
+.code{display:grid;grid-template-columns:minmax(0,.6fr) minmax(0,1.4fr);gap:40px;padding:36px 0;border-bottom:1px solid var(--a-line)}
+.codebox{background:#191712;color:#E9E2D2;padding:20px 22px;position:relative;overflow:auto}
+.codebox pre{margin:0;font-family:var(--mono);font-size:10.5px;line-height:1.85;white-space:pre;color:#E9E2D2}
+.codebox .copybtn{position:absolute;top:10px;right:10px;border:1px solid #5B5547;color:#D8D0BE;font-size:9px;padding:4px 8px;background:#191712}
+.codebox .copybtn:hover{border-color:#E9E2D2}
+.codehead{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px}
+.codehead h3{font-family:var(--mono);font-size:9px;letter-spacing:.14em;color:var(--a-muted);font-weight:400;margin:0;text-transform:uppercase}
+.refs{padding:30px 0;border-bottom:1px solid var(--a-line)}
+.refs ul{list-style:none;margin:8px 0 0;padding:0}
+.refs li{display:flex;align-items:baseline;gap:12px;padding:7px 0;border-top:1px solid var(--a-line);font-size:11px}
+.refs li span.ri{font-family:var(--mono);font-size:8px;color:var(--a-muted);min-width:92px}
+.refs li a{border-bottom:1px solid transparent}
+.refs li a:hover{border-bottom-color:var(--a-ink)}
+.refs li em{font-style:normal;font-family:var(--mono);font-size:8px;color:var(--a-muted);margin-left:auto;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pager{display:flex;justify-content:space-between;gap:20px;padding:26px 0 0}
+.pager a{display:flex;flex-direction:column;gap:3px;font-size:12px;max-width:46%}
+.pager a span{font-family:var(--mono);font-size:8px;letter-spacing:.1em;color:var(--a-muted)}
+.pager a:hover b{color:var(--ui-rule)}
+.pager .next{text-align:right;margin-left:auto}
+.pager b{font-family:var(--serif);font-weight:600;font-size:15px}
+.sitefoot-main{border-top:1px solid var(--a-line);padding:22px 32px;display:flex;justify-content:space-between;gap:20px;font-family:var(--mono);font-size:9px;letter-spacing:.05em;color:var(--a-muted)}
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,14px);background:var(--a-ink);color:var(--paper);padding:8px 16px;font-size:11px;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:200;letter-spacing:.04em}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.voice-serif{--demo-display:var(--serif)}
+.voice-sans{--demo-display:var(--sans)}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:2px solid var(--a-red);outline-offset:2px}
+.voice-mono{--demo-display:var(--sans)}
+.voice-mono .wkicker,.voice-mono .s-top,.voice-mono .frame-label,.voice-mono .hero-card .k{font-family:var(--mono)}
+.voice-mono .wnavlinks,.voice-mono .wsub{letter-spacing:.01em}
+@media (max-width:980px){
+  .hero{grid-template-columns:1fr;gap:26px}
+  .hero-side{border-left:0;padding-left:0;border-top:1px solid var(--a-line);padding-top:18px;flex-direction:row;align-items:flex-end;flex-wrap:wrap}
+  .bigno{font-size:64px}
+  .meta{grid-template-columns:1fr;gap:28px}
+  .strip,.code{grid-template-columns:1fr;gap:26px}
+  .s-body{grid-template-columns:1fr 1fr;gap:20px}
+}
+@media (max-width:760px){
+  .topbar{padding:11px 18px;gap:10px;flex-wrap:wrap}
+  .topmeta{display:none}
+  .topright{gap:12px;font-size:10px}
+  main{padding:0 18px 56px}
+  .swatches{grid-template-columns:repeat(3,1fr)}
+  .state-grid{grid-template-columns:repeat(2,1fr)}
+  .sw .cap{border-right:1px solid var(--a-line)}
+  .sw:nth-child(3n) .cap{border-right:0}
+  .sw:nth-child(n+4) .cap{border-top:1px solid var(--a-line)}
+  .slide{padding:22px 22px 16px;aspect-ratio:auto;min-height:560px}
+  .s-body{grid-template-columns:1fr;gap:18px}
+  .s-bullets li{font-size:10px}
+  .doc{padding:24px 22px 20px}
+  .site{padding:0 18px}
+  .snavlinks{display:none}
+  .whero{grid-template-columns:1fr;gap:20px}
+  .wstats{grid-template-columns:1fr;border-top:0}
+  .wstat{border-right:0;border-top:1px solid var(--p-line);padding:10px 0}
+  .wstat:first-child{border-top:0}
+  .wcards{grid-template-columns:1fr}
+  .wtablewrap{grid-template-columns:1fr;gap:14px}
+  .demo-mat{padding:12px}
+  .demo-head{flex-direction:column;align-items:flex-start;gap:6px}
+  .demo-head p{text-align:left}
+  .series-row{grid-template-columns:repeat(2,1fr)}
+  .codebox pre{font-size:9.5px}
+  .refs li em{display:none}
+  .sitefoot-main{flex-direction:column;padding:18px}
+}
+
+/* ===== readability pass · 中文基线字号 ===== */
+body{font-size:16px}
+.topmeta{font-size:11px}
+.topright{font-size:12px}
+.eyebrow{font-size:10.5px}
+.intro-note{font-size:13px;line-height:1.85}
+.desc{font-size:16px;line-height:1.9}
+.tag{font-size:11.5px;padding:5px 9px}
+.swatch-head{font-size:10.5px}
+.sw .cap{padding:10px 10px 18px;min-height:74px}
+.sw .cap b{font-size:13px}
+.sw .cap span{font-size:10.5px;line-height:1.5}
+.sw .hex{font-size:11px}
+.states-head .hint{font-size:10.5px}
+.state .hex{font-size:10.5px}
+.state figcaption{padding:6px 7px 7px;min-height:40px}
+.state figcaption b{font-size:11px}
+.state figcaption span{font-size:9.5px}
+.state-note{font-size:12px;line-height:1.85}
+.shared-mini .state-note{font-size:11.5px}
+.mini-fn .bar,.mini-fn .soft{font-size:11px}
+.mini-neutral-lab{font-size:9px}
+.sec-title{font-size:11px}
+.tokens th{font-size:9.5px}
+.tokens td{font-size:13px;padding:10px 8px 10px 0}
+.tokens td.role{font-size:10px}
+.tokens td.nm b{font-size:13px}
+.tokens td.nm span{font-size:11px;line-height:1.45;margin-top:2px}
+.tokens td.hx{font-size:11.5px}
+.tokens td.hx span{font-size:9.5px}
+.proplabel{font-size:10.5px;line-height:1.8}
+.conrow{font-size:12px;padding:8px 0}
+.conrow b{font-size:11.5px}
+.grade{font-size:9px}
+.demo-head p{font-size:10.5px;line-height:1.75}
+.frame-label{font-size:10.5px}
+.s-top{font-size:10px}
+.slide h2{font-size:clamp(28px,3.2vw,42px)}
+.s-sub{font-size:14px;margin-bottom:16px}
+.s-bullets li{font-size:14px;line-height:1.6;padding:9px 0 9px 27px}
+.s-bullets li::before{font-size:10px;top:11px}
+.s-bullets li:first-child::before{top:3px}
+.s-take span{font-size:10.5px;margin-bottom:4px}
+.s-take p{font-size:14px;line-height:1.7}
+.s-chart figcaption{font-size:12px}
+.s-chart figcaption em{font-size:10px}
+.bar b{font-size:10px;top:-12px}
+.g-label{font-size:10px;bottom:-16px}
+.s-legend{font-size:10px;margin-top:10px}
+.s-table{font-size:12px}
+.s-table th{font-size:10px}
+.s-table td{padding:6px 8px 6px 0}
+.s-foot{font-size:10px}
+.doc h3{font-size:25px}
+.doc p{font-size:13px;line-height:1.95}
+.doc blockquote{font-size:14px}
+.doc-top,.doc-foot{font-size:10px}
+.doc-points div{font-size:11px;line-height:1.65}
+.doc-points b{font-size:12px}
+.bbar .url{font-size:9.5px}
+.sname{font-size:15px}
+.snavlinks{font-size:12px}
+.snav .btn-p{font-size:10px;padding:7px 12px}
+.wkicker{font-size:9.5px}
+.whero h1{font-size:clamp(30px,3.4vw,42px)}
+.wsub{font-size:14px;line-height:1.85}
+.btn-p,.btn-g{font-size:11px;padding:9px 15px}
+.hero-card .k{font-size:9px}
+.hero-card .cap{font-size:10.5px}
+.wstat span{font-size:11px}
+.wcard h3{font-size:16px}
+.wcard p{font-size:13px;line-height:1.75}
+.wtablewrap h4{font-size:16px}
+.wtablewrap p{font-size:11.5px}
+.wtable{font-size:12.5px}
+.wtable th{font-size:10px}
+.wtable td{padding:7px 0}
+.wtable td:not(:first-child){font-size:12.5px}
+.sitefoot{font-size:10px}
+.series-row figcaption{font-size:11px}
+.series-row figcaption span{font-size:9.5px}
+.tip h3{font-size:10.5px}
+.tip p,.tip li{font-size:12.5px}
+.codehead h3{font-size:10.5px}
+.codebox pre{font-size:12px;line-height:1.9}
+.codebox .copybtn{font-size:10px}
+.refs li{font-size:12.5px;line-height:1.7}
+.refs li span.ri{font-size:10.5px}
+.refs li em{font-size:9.5px}
+.pager a{font-size:13px}
+.pager a span{font-size:9.5px}
+.sitefoot-main{font-size:10px}
+.toast{font-size:12px}
+@media (max-width:760px){
+  .s-bullets li{font-size:13px}
+  .codebox pre{font-size:11.5px}
+}
+
+
+</style>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<header class="topbar">
+  <a class="brand" href="../index.html">色鉴<small>ATLAS</small></a>
+  <span class="topmeta">NO.23 / SCENARIO PPT / WORD</span>
+  <div class="topright">
+    <a class="xlink" href="../cards/24-higher-ed-web.html">同行业 · WEB / UI 版 →</a>
+    <a href="../index.html#library">← 返回图谱</a>
+  </div>
+</header>
+<div class="spine"><i style="flex:2.0;background:#F6F2E6"></i><i style="flex:1.4;background:#FFFDF7"></i><i style="flex:2.8;background:#1B2A41"></i><i style="flex:1.0;background:#7A2E3C"></i><i style="flex:1.9;background:#1C2430"></i><i style="flex:1.2;background:#575D66"></i><i style="flex:1.0;background:#DAD2C2"></i></div>
+<main>
+  <section class="hero">
+    <div>
+      <div class="eyebrow"><span class="dot" style="background:#1B2A41"></span>HIGHER EDUCATION &AMP; RESEARCH · 高校与科研 · PPT / WORD</div>
+      <h1>学院藏青<em>Academic Navy &amp; Ivory</em></h1>
+      <p class="desc">藏青与米白承接学术出版物的克制，酒红只做章节标记；适合答辩、课题申报与研究简报。</p>
+      <p class="intro-note"><b style="color:var(--a-ink);font-weight:500">行业观察</b> · Harvard 的绯红 #A51C30、Oxford 的牛津蓝 #002147、Stanford 的 Cardinal #820000，都以单一深色加米白纸张色建立学院感；高校材料普遍克制，少用多色渐变。</p>
+      <div class="tags"><span class="tag mood">克制</span><span class="tag mood">庄重</span><span class="tag mood">学术</span><span class="tag key">高校</span><span class="tag key">学术答辩</span><span class="tag key">论文</span><span class="tag key">科研</span><span class="tag key">课题申报</span><span class="tag key">学院</span><span class="tag key">研究简报</span></div>
+    </div>
+    <aside class="hero-side">
+      <div class="bigno">23</div>
+      <div class="meta-list">
+        <b>医疗与科教公益</b>
+        场景 · 文档<br>
+        令牌 · 7 + 4 系列<br>
+        对比度 · 已实测<br>
+        ID · higher-ed-ppt
+      </div>
+    </aside>
+  </section>
+  <div class="swatch-head"><span>色板 / SWATCHES</span><span>点击色块复制 HEX</span></div>
+  <section class="swatches" aria-label="色板"><figure class="sw" data-copy="#F6F2E6" title="点击复制 #F6F2E6"><div class="chip" style="background:#F6F2E6"><span class="hex" style="color:#111111">#F6F2E6</span></div><figcaption class="cap"><b>米白</b><span>BG · 幻灯片与文档底色</span></figcaption></figure><figure class="sw" data-copy="#FFFDF7" title="点击复制 #FFFDF7"><div class="chip" style="background:#FFFDF7"><span class="hex" style="color:#111111">#FFFDF7</span></div><figcaption class="cap"><b>纸白</b><span>SURFACE · 卡片、表格</span></figcaption></figure><figure class="sw" data-copy="#1C2430" title="点击复制 #1C2430"><div class="chip" style="background:#1C2430"><span class="hex" style="color:#FFFFFF">#1C2430</span></div><figcaption class="cap"><b>墨黑</b><span>INK · 标题与正文</span></figcaption></figure><figure class="sw" data-copy="#575D66" title="点击复制 #575D66"><div class="chip" style="background:#575D66"><span class="hex" style="color:#FFFFFF">#575D66</span></div><figcaption class="cap"><b>石板灰</b><span>MUTED · 注释、页脚、参考文献</span></figcaption></figure><figure class="sw" data-copy="#1B2A41" title="点击复制 #1B2A41"><div class="chip" style="background:#1B2A41"><span class="hex" style="color:#FFFFFF">#1B2A41</span></div><figcaption class="cap"><b>学院藏青</b><span>PRIMARY · 章节页、标题条、主按钮</span></figcaption></figure><figure class="sw" data-copy="#7A2E3C" title="点击复制 #7A2E3C"><div class="chip" style="background:#7A2E3C"><span class="hex" style="color:#FFFFFF">#7A2E3C</span></div><figcaption class="cap"><b>学术酒红</b><span>ACCENT · 章节号、引用线，≤10%</span></figcaption></figure><figure class="sw" data-copy="#DAD2C2" title="点击复制 #DAD2C2"><div class="chip" style="background:#DAD2C2"><span class="hex" style="color:#111111">#DAD2C2</span></div><figcaption class="cap"><b>米灰线</b><span>LINE · 表格线、分隔线</span></figcaption></figure></section>
+  <section class="meta">
+    <div><p class="sec-title">色彩令牌 / Tokens</p><table class="tokens"><thead><tr><th></th><th>角色</th><th>名称与用途</th><th style="text-align:right">HEX / RGB</th></tr></thead><tbody><tr><td class="mini"><i style="background:#F6F2E6"></i></td><td class="role">BG</td><td class="nm"><b>米白</b><span>幻灯片与文档底色</span></td><td class="hx"><b>#F6F2E6</b><span>rgb(246, 242, 230)</span></td></tr><tr><td class="mini"><i style="background:#FFFDF7"></i></td><td class="role">SURFACE</td><td class="nm"><b>纸白</b><span>卡片、表格</span></td><td class="hx"><b>#FFFDF7</b><span>rgb(255, 253, 247)</span></td></tr><tr><td class="mini"><i style="background:#1C2430"></i></td><td class="role">INK</td><td class="nm"><b>墨黑</b><span>标题与正文</span></td><td class="hx"><b>#1C2430</b><span>rgb(28, 36, 48)</span></td></tr><tr><td class="mini"><i style="background:#575D66"></i></td><td class="role">MUTED</td><td class="nm"><b>石板灰</b><span>注释、页脚、参考文献</span></td><td class="hx"><b>#575D66</b><span>rgb(87, 93, 102)</span></td></tr><tr><td class="mini"><i style="background:#1B2A41"></i></td><td class="role">PRIMARY</td><td class="nm"><b>学院藏青</b><span>章节页、标题条、主按钮</span></td><td class="hx"><b>#1B2A41</b><span>rgb(27, 42, 65)</span></td></tr><tr><td class="mini"><i style="background:#7A2E3C"></i></td><td class="role">ACCENT</td><td class="nm"><b>学术酒红</b><span>章节号、引用线，≤10%</span></td><td class="hx"><b>#7A2E3C</b><span>rgb(122, 46, 60)</span></td></tr><tr><td class="mini"><i style="background:#DAD2C2"></i></td><td class="role">LINE</td><td class="nm"><b>米灰线</b><span>表格线、分隔线</span></td><td class="hx"><b>#DAD2C2</b><span>rgb(218, 210, 194)</span></td></tr></tbody></table></div>
+    <aside class="aside"><div class="prop"><p class="sec-title">建议面积比 / 60-30-10</p><div class="propbar"><i class="p-bg"></i><i class="p-pr"></i><i class="p-ac"></i></div><div class="proplabel">米白 60 · 藏青 30 · 酒红 10</div></div><div><p class="sec-title">对比度实测 / WCAG</p><div class="conrow"><span>正文 ink / bg</span><div><b>14.0:1</b><em class="grade g-ok">AAA</em></div></div><div class="conrow"><span>次文 muted / bg</span><div><b>5.9:1</b><em class="grade g-ok">AA</em></div></div><div class="conrow"><span>主按钮 primary 文字</span><div><b>14.4:1</b><em class="grade g-ok">AAA</em></div></div><div class="conrow"><span>强调 accent 文字</span><div><b>9.2:1</b><em class="grade g-ok">AAA</em></div></div><div class="conrow" style="border-top:0;padding-top:9px"><span>主按钮文字色</span><b>#FFFFFF</b></div></div></aside>
+  </section>
+  
+  
+  <section class="demo">
+    <div class="demo-head">
+      <h2>效果页 · PPT / WORD</h2>
+      <p>高校与科研 / Academic Navy &amp; Ivory<br>示例文案与数字仅用于配色演示</p>
+    </div>
+    <div class="demo-mat">
+<div class="frame-label"><span>幻灯片 / 16:9</span><span>Academic Navy &amp; Ivory</span></div>
+<div class="slide voice-serif">
+  <div class="s-top"><span>博士学位论文答辩 · 2026</span><span>HIGHER EDUCATION &AMP; RESEARCH · Academic Navy &amp; Ivory</span></div>
+  <h2>城市边缘区的空间韧性研究</h2>
+  <p class="s-sub">以滨江老工业区为例 · 建筑学院</p>
+  <div class="s-body">
+    <div class="s-left">
+      <ol class="s-bullets"><li>完成 4 个社区、612 份有效问卷与 38 次深度访谈</li><li>社区自组织密度与灾后恢复速度呈显著正相关（r=0.63）</li><li>提出「微更新—共享空间—社区运营」三层韧性框架</li></ol>
+      <div class="s-take"><span>结论 / TAKEAWAY</span><p>真正的学术，是把复杂说清楚，而不是把简单说复杂。</p></div>
+      <table class="s-table"><thead><tr><th>指标</th><th>基线</th><th>2026</th></tr></thead><tbody><tr><td>公共空间可达性</td><td>54.2</td><td>61.8</td></tr><tr><td>社区活动频次</td><td>3.1 次/月</td><td>4.6 次/月</td></tr><tr><td>居民归属感</td><td>62%</td><td>71%</td></tr></tbody></table>
+    </div>
+    <figure class="s-chart">
+      <figcaption><span>样本社区韧性评分</span><em>分</em></figcaption>
+      <div class="plot"><div class="grid"></div><div class="groups"><div class="group"><div class="bars"><div class="bar" style="--h:100.0"><b>72</b></div><div class="bar s2" style="--h:94.4"><b>68</b></div></div><span class="g-label">社区A</span></div><div class="group"><div class="bars"><div class="bar" style="--h:88.9"><b>64</b></div><div class="bar s2" style="--h:84.7"><b>61</b></div></div><span class="g-label">社区B</span></div><div class="group"><div class="bars"><div class="bar" style="--h:80.6"><b>58</b></div><div class="bar s2" style="--h:76.4"><b>55</b></div></div><span class="g-label">社区C</span></div><div class="group"><div class="bars"><div class="bar" style="--h:68.1"><b>49</b></div><div class="bar s2" style="--h:72.2"><b>52</b></div></div><span class="g-label">社区D</span></div></div></div>
+      <div class="s-legend"><span><i style="background:var(--p-c1)"></i>社会网络</span><span><i style="background:var(--p-c2)"></i>空间适应</span></div>
+    </figure>
+  </div>
+  <div class="s-foot"><span>数据为演示数据 · 来源：学位论文答辩示例</span><span>01 / 08</span></div>
+</div>
+<div class="frame-label"><span>Word 文档 / A4</span><span>标题 · 正文 · 引用</span></div>
+<div class="doc-wrap"><div class="doc voice-serif">
+  <div class="doc-top"><span>高校与科研 · 内部文件</span><span>2026 · 编号 01</span></div>
+  <h3>关于老工业区社区更新的政策建议</h3>
+  <p>建议以存量空间微更新替代大拆大建，把连续步行网络、社区公共厨房与托幼空间纳入更新优先级，并建立社区运营的稳定资金机制。</p>
+  <blockquote>真正的学术，是把复杂说清楚，而不是把简单说复杂。</blockquote>
+  <div class="doc-points"><div><b>完成 4 个社区、612 份有效问卷</b>完成 4 个社区、612 份有效问卷与 38 次深度访谈</div><div><b>社区自组织密度与灾后恢复速度呈显著正</b>社区自组织密度与灾后恢复速度呈显著正相关（r=0.63）</div></div>
+  <div class="doc-foot"><span>数据为演示数据 · 来源：学位论文答辩示例</span><span>第 1 页 / 共 4 页</span></div>
+</div></div>
+</div>
+  </section>
+  
+<section class="strip">
+  <div>
+    <p class="sec-title">图表系列色 / Series</p>
+    <div class="series-row"><figure><div class="sc" style="background:#1B2A41"></div><figcaption><b>学院藏青</b><span>#1B2A41</span></figcaption></figure><figure><div class="sc" style="background:#6B7F99"></div><figcaption><b>雾蓝灰</b><span>#6B7F99</span></figcaption></figure><figure><div class="sc" style="background:#C8A45A"></div><figcaption><b>浅金</b><span>#C8A45A</span></figcaption></figure><figure><div class="sc" style="background:#C9BFA8"></div><figcaption><b>米灰</b><span>#C9BFA8</span></figcaption></figure></div>
+    <p style="font-size:12.5px;line-height:1.85;color:var(--a-muted);margin:10px 0 0">多类数据按顺序取色；超过 4 类时用线型或面积区分，不要继续加饱和度。</p>
+  </div>
+  <div class="tips">
+    <div class="tip"><h3>排版建议 / Type</h3><p>标题：思源宋体 SemiBold；正文：思源宋体 Regular；注释用黑体。</p></div>
+    <div class="tip"><h3>使用提醒 / Notes</h3><ul><li>酒红只做章节号与引用线，不做大块底色。</li><li>图表避免高饱和色，保持印刷友好。</li><li>中英文混排时统一使用衬线标题。</li></ul></div>
+    <div class="tip"><h3>落地检查 / Checklist</h3><ul><li>投影优先：正文与背景对比度 ≥ 7:1，避免浅灰细字。</li><li>图表系列色按 c1–c4 使用；灰度打印仍要能区分。</li><li>金色/强调色只标关键数字，面积不超过 10%。</li></ul></div>
+  </div>
+</section>
+
+  
+<section class="code">
+  <div>
+    <div class="codehead"><h3>落到前端 / CSS Variables</h3><button class="btn line" style="padding:6px 11px;font-size:11px" data-copy-target="#css-snippet">复制 CSS</button></div>
+    <p style="font-size:13.5px;line-height:1.9;color:var(--a-muted);margin:0 0 12px">直接把令牌写进 <code style="font-family:var(--mono);font-size:11.5px">:root</code>。主按钮用 <code style="font-family:var(--mono);font-size:11.5px">primary + on-primary</code>，强调色只用于数据高点，不要拿来铺底。</p>
+    <ul style="font-size:12.5px;line-height:1.85;color:var(--a-muted);margin:0;padding-left:15px">
+      <li>深色模式：反转 bg / surface / ink / muted，重新跑一次对比度。</li>
+      <li>表格与卡片边框统一用 line，不要每处都加深。</li>
+      <li>图表按 c1–c4 顺序取色；超过 4 类时用面积或线型区分。</li>
+    </ul>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:16px">
+      <button class="btn line" style="padding:7px 12px;font-size:11px" data-copy-target="#ai-prompt-higher-ed-ppt">复制 AI 应用提示</button>
+    </div>
+    <pre id="ai-prompt-higher-ed-ppt" hidden>使用「色鉴 ATLAS」色卡 higher-ed-ppt（高校与科研 · PPT / WORD · 学院藏青）配置我的应用。
+
+只允许使用以下令牌，不要自创相近色：
+bg #F6F2E6；surface #FFFDF7；ink #1C2430；muted #575D66；primary #1B2A41；accent #7A2E3C；line #DAD2C2
+on-primary #FFFFFF；on-accent #FFFFFF；c1=#1B2A41 / c2=#6B7F99 / c3=#C8A45A / c4=#C9BFA8
+
+映射：页面底=bg；卡片=surface；标题=ink；次要文字=muted；主按钮/品牌=primary；数据高亮=accent（面积≤10%）；边框=line；图表=c1..c4。
+
+要求：
+1. 输出可直接使用的 :root CSS 变量（含 on-primary / on-accent）；
+2. 如需要深色模式，反转 bg/surface/ink/muted 后重新校验对比度，不得直接照搬；
+3. 给出按钮、卡片、数据表格 3 个组件示例；
+4. 列出 3 条最可能翻车的可访问性或版式问题；
+5. 若我的现有品牌色与此 primary 冲突，先给保留品牌色的替代方案。
+
+我的技术栈：&lt;HTML/CSS / React / Tailwind / Vue / 其他&gt;</pre>
+  </div>
+  <div class="codebox">
+    <button class="copybtn" data-copy-target="#css-snippet">COPY CSS</button>
+    <pre id="css-snippet">/* 高校与科研 · 学院藏青 — PPT / WORD */
+:root {
+  --bg: #F6F2E6;  /* 幻灯片与文档底色 */
+  --surface: #FFFDF7;  /* 卡片、表格 */
+  --ink: #1C2430;  /* 标题与正文 */
+  --muted: #575D66;  /* 注释、页脚、参考文献 */
+  --primary: #1B2A41;  /* 章节页、标题条、主按钮 */
+  --accent: #7A2E3C;  /* 章节号、引用线，≤10% */
+  --line: #DAD2C2;  /* 表格线、分隔线 */
+  --on-primary: #FFFFFF;
+  --on-accent: #FFFFFF;
+  --c1: #1B2A41;
+  --c2: #6B7F99;
+  --c3: #C8A45A;
+  --c4: #C9BFA8;
+}
+
+/* 建议配比：米白 60 · 藏青 30 · 酒红 10 */
+/* 图表按 --c1 → --c4 顺序取色；强调色面积不超过 10%。 */</pre>
+  </div>
+</section>
+<section class="refs" style="border-bottom:0;padding-top:22px">
+  <div class="codehead"><h3>落到 Office / 文档</h3><button class="btn line" style="padding:6px 11px;font-size:11px" data-copy-target="#json-snippet">复制 JSON</button></div>
+  <p style="font-size:13.5px;line-height:1.9;color:var(--a-muted);margin:0 0 8px">PowerPoint：设计 → 变体 → 颜色 → 自定义颜色，把 <b style="color:var(--a-ink)">#1B2A41</b> 设为强调 1、<b style="color:var(--a-ink)">#7A2E3C</b> 设为强调 2、<b style="color:var(--a-ink)">#F6F2E6</b> 设为浅色 1。Word：表格线用 line，正文不要用纯黑。</p>
+  <details style="margin-top:10px"><summary style="cursor:pointer;font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;color:var(--a-muted)">查看可复制 JSON</summary>
+  <pre id="json-snippet" style="font-family:var(--mono);font-size:11.5px;line-height:1.85;background:var(--paper2);border:1px solid var(--a-line);padding:12px;overflow:auto">{
+  &quot;id&quot;: &quot;higher-ed-ppt&quot;,
+  &quot;industry&quot;: &quot;高校与科研&quot;,
+  &quot;scenario&quot;: &quot;ppt&quot;,
+  &quot;title&quot;: &quot;学院藏青&quot;,
+  &quot;tokens&quot;: {
+    &quot;bg&quot;: &quot;#F6F2E6&quot;,
+    &quot;surface&quot;: &quot;#FFFDF7&quot;,
+    &quot;ink&quot;: &quot;#1C2430&quot;,
+    &quot;muted&quot;: &quot;#575D66&quot;,
+    &quot;primary&quot;: &quot;#1B2A41&quot;,
+    &quot;accent&quot;: &quot;#7A2E3C&quot;,
+    &quot;line&quot;: &quot;#DAD2C2&quot;
+  },
+  &quot;on_primary&quot;: &quot;#FFFFFF&quot;,
+  &quot;on_accent&quot;: &quot;#FFFFFF&quot;,
+  &quot;series&quot;: [
+    &quot;#1B2A41&quot;,
+    &quot;#6B7F99&quot;,
+    &quot;#C8A45A&quot;,
+    &quot;#C9BFA8&quot;
+  ],
+  &quot;proportion&quot;: &quot;米白 60 · 藏青 30 · 酒红 10&quot;,
+  &quot;notes&quot;: [
+    &quot;酒红只做章节号与引用线，不做大块底色。&quot;,
+    &quot;图表避免高饱和色，保持印刷友好。&quot;,
+    &quot;中英文混排时统一使用衬线标题。&quot;
+  ]
+}</pre></details>
+</section>
+
+  <section class="refs"><p class="sec-title">行业参考 / References</p><ul><li><span class="ri">高校与科研</span><a href="https://identity.stanford.edu/design-elements/color/" target="_blank" rel="noopener">Stanford Identity · Color</a><em>identity.stanford.edu</em></li><li><span class="ri">高校与科研</span><a href="https://www.cam.ac.uk/brand-resources" target="_blank" rel="noopener">University of Cambridge · Brand resources</a><em>cam.ac.uk</em></li></ul></section>
+  <nav class="pager"><a href="../cards/22-k12-education-web.html"><span>← PREV · NO.22</span><b>K12 教育 · 阳光课堂</b></a><a class="next" href="../cards/24-higher-ed-web.html"><span>NEXT · NO.24 →</span><b>高校与科研 · 学院酒红</b></a></nav>
+</main>
+<footer class="sitefoot-main">
+  <span>色鉴 ATLAS · 行业配色图谱 · 23 / higher-ed-ppt</span>
+  <span>调研型色卡 · 非任何品牌的官方 VI</span>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+(() => {
+  const toast = document.getElementById('toast');
+  let timer = null;
+  function show(msg) {
+    if (!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('on');
+    clearTimeout(timer);
+    timer = setTimeout(() => toast.classList.remove('on'), 1500);
+  }
+  async function copy(text) {
+    try { await navigator.clipboard.writeText(text); }
+    catch (e) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); } catch (err) {}
+      ta.remove();
+    }
+    show('已复制 ' + (text.length > 44 ? text.slice(0, 44) + '…' : text));
+  }
+  document.querySelectorAll('[data-copy]').forEach(el => {
+    el.addEventListener('click', e => {
+      e.preventDefault();
+      copy(el.getAttribute('data-copy'));
+    });
+  });
+  document.querySelectorAll('[data-copy-target]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const target = document.querySelector(btn.getAttribute('data-copy-target'));
+      if (target) copy(target.textContent.trim());
+    });
+  });
+})();
+</script>
+</body>
+</html>

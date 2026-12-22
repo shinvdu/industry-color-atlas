@@ -1,0 +1,21 @@
+# 发布暂存目录（由 tools/stage.sh 生成）
+site/
+
+# 本地部署状态与配置（含账户资源 ID / 本机 profile）
+.aws-static-site/
+aws-static-site.env
+
+# 本机原始需求草稿
+promtType.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

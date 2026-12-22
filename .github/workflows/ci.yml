@@ -1,0 +1,33 @@
+name: build
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build the atlas
+        run: python3 tools/build.py --out _site
+
+      - name: Assert zero contrast warnings
+        run: |
+          cat _site/build-report.txt
+          grep -Eq '^warnings[[:space:]]+0$' _site/build-report.txt
+
+      - name: Upload generated site
+        uses: actions/upload-artifact@v4
+        with:
+          name: atlas-site
+          path: _site

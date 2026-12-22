@@ -1,0 +1,64 @@
+{
+  "name": "色鉴共享层",
+  "version": "1.0",
+  "description": "全站共享的功能色与中性阶。功能色不随行业变化；行业色卡只负责品牌气质，状态、结构与可读性由本层兜底。",
+  "neutrals": {
+    "50": { "hex": "#FAF9F6", "light": "页面底", "dark": "标题文字" },
+    "100": { "hex": "#F2F1EB", "light": "卡片 / 输入框底", "dark": "强文字" },
+    "200": { "hex": "#E5E3DA", "light": "细分隔线", "dark": "正文" },
+    "300": { "hex": "#D1CEC2", "light": "禁用边框", "dark": "次要文字" },
+    "400": { "hex": "#B1ADA0", "light": "占位 / 弱图标", "dark": "三级文字（大字）" },
+    "500": { "hex": "#8A8578", "light": "三级文字（大字）", "dark": "占位 / 弱提示" },
+    "600": { "hex": "#676259", "light": "次要文字", "dark": "禁用文字" },
+    "700": { "hex": "#4C4841", "light": "正文", "dark": "边框 / 强分隔" },
+    "800": { "hex": "#34312C", "light": "强调文字", "dark": "卡片 / 输入框底" },
+    "900": { "hex": "#1D1B17", "light": "标题 / 深色底", "dark": "页面底 / 标题" }
+  },
+  "functional": {
+    "light": {
+      "success": { "label": "成功", "solid": "#2A7A55", "soft": "#E9F4EE", "text": "#2A7A55", "border": "#A6C9B8", "on": "#FFFFFF", "example": "已保存 / 审核通过" },
+      "warning": { "label": "警告", "solid": "#9A6516", "soft": "#FBF0DC", "text": "#7A4E0E", "border": "#D9BF97", "on": "#FFFFFF", "example": "待处理 / 额度不足" },
+      "danger": { "label": "错误", "solid": "#B23A32", "soft": "#FAEAE7", "text": "#B23A32", "border": "#E1ACA8", "on": "#FFFFFF", "example": "失败 / 已过期" },
+      "info": { "label": "信息", "solid": "#2F6298", "soft": "#EAF1F8", "text": "#2F6298", "border": "#A9BFD6", "on": "#FFFFFF", "example": "同步中 / 有新版本" }
+    },
+    "dark": {
+      "success": { "label": "成功", "solid": "#5FCB93", "soft": "#28372B", "text": "#5FCB93", "border": "#3B6B4F", "on": "#111111", "example": "已保存 / 审核通过" },
+      "warning": { "label": "警告", "solid": "#E3B34C", "soft": "#3D331F", "text": "#E3B34C", "border": "#77602F", "on": "#111111", "example": "待处理 / 额度不足" },
+      "danger": { "label": "错误", "solid": "#F08075", "soft": "#3F2B26", "text": "#F08075", "border": "#7D4942", "on": "#111111", "example": "失败 / 已过期" },
+      "info": { "label": "信息", "solid": "#7DB4E8", "soft": "#2C3338", "text": "#7DB4E8", "border": "#486076", "on": "#111111", "example": "同步中 / 有新版本" }
+    }
+  },
+  "neutral_usage": {
+    "light": {
+      "page_bg": "50",
+      "surface": "100",
+      "border": "200",
+      "disabled_border": "300",
+      "placeholder": "400",
+      "tertiary": "500",
+      "secondary": "600",
+      "body": "700",
+      "strong": "800",
+      "heading": "900"
+    },
+    "dark": {
+      "page_bg": "900",
+      "surface": "800",
+      "border": "700",
+      "disabled": "600",
+      "placeholder": "500",
+      "tertiary": "400",
+      "secondary": "300",
+      "body": "200",
+      "strong": "100",
+      "heading": "50"
+    }
+  },
+  "rules": [
+    "功能色与中性阶全站共用，不随行业变化。",
+    "浅色界面使用 functional.light；深色界面使用 functional.dark。",
+    "solid 用于按钮与徽标；soft 用于提示条、标签背景；text 用于 soft 上的文字；border 用于 soft 容器边框；on 用于 solid 上的文字。",
+    "中性阶按 neutral_usage 取用，不要用纯黑 / 纯白替代。",
+    "行业色卡不重造 success / warning / danger / info；如产品已有功能色，优先继承产品设计系统。"
+  ]
+}
